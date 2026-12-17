@@ -1,20 +1,20 @@
 class Skytale < Formula
   desc "Encrypted vulnerability search for lockfiles, SBOMs and vendored source"
   homepage "https://skytalelabs.com/?c=homebrew"
-  version "0.0.14"
+  version "0.0.15"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.14/skytale-darwin-arm64.tar.gz"
-      sha256 "7edf14554653fda2c5bf85242e8dd19e34c97ae9c1c71cfc947dd778f5e6d7eb"
+      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.15/skytale-darwin-arm64.tar.gz"
+      sha256 "3c7861c9a709175a4f20b808b8310f11fc2f7079c1b2322b57c8a94d36576c73"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.14/skytale-linux-x86_64.tar.gz"
-      sha256 "a5088afa8954faffe344b60fd3ce7fe5553500e141821ec1b27d2b6c502f3608"
+      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.15/skytale-linux-x86_64.tar.gz"
+      sha256 "f110788f829fd8f56157d56184240f3a05b37e4b2da1ffad1dc9c551940e4276"
     end
   end
 
@@ -27,7 +27,7 @@ class Skytale < Formula
 
   def caveats
     <<~EOS
-      Searching needs a key: sign up at https://skytalelabs.com/ and copy it from
+      Searching needs a key: sign up at https://skytalelabs.com/?c=homebrew and copy it from
       your account page, then export SKYTALE_API_KEY or add api_key=YOUR_KEY to
       ~/.skytale/config. To use it as an MCP server: claude mcp add skytale -- skytale
     EOS
