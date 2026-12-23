@@ -1,20 +1,20 @@
 class Skytale < Formula
   desc "Encrypted vulnerability search for lockfiles, SBOMs and vendored source"
   homepage "https://skytalelabs.com/?c=homebrew"
-  version "0.0.24"
+  version "0.0.25"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.24/skytale-darwin-arm64.tar.gz"
-      sha256 "09a16b0c753893e311e08788938f32b37c081dfed23e52d74c0bb1b436577b8d"
+      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.25/skytale-darwin-arm64.tar.gz"
+      sha256 "6ae961d4138397f17fe17d9de64f9f392509c242418a14f4ce4e3e09ea2c2228"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.24/skytale-linux-x86_64.tar.gz"
-      sha256 "dce8d0aa76709e0b71085ade277cc6b2f60a6c0f16f893ffc932afa32edddace"
+      url "https://github.com/skytalelabs/skytale/releases/download/v0.0.25/skytale-linux-x86_64.tar.gz"
+      sha256 "104f14a462538b6880ab24de66de7e7f9ead2ae5252617f08dee049509cd8339"
     end
   end
 
